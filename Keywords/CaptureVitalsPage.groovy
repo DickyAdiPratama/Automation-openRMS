@@ -66,11 +66,11 @@ public class CaptureVitalsPage {
 	
 	@Keyword
 	def inputBloodPressure(String bloodpressuresystolic, String bloodpressurediastolic) {
-	WebUI.setText(findTestObject('Capture Vitals/Input_Blood Pressure_systolic'), bloodpressuresystolic)
+		WebUI.setText(findTestObject('Capture Vitals/Input_Blood Pressure_systolic'), bloodpressuresystolic)
 
-	WebUI.setText(findTestObject('Capture Vitals/input_Blood Pressure diastolic'), bloodpressurediastolic)
+		WebUI.setText(findTestObject('Capture Vitals/input_Blood Pressure diastolic'), bloodpressurediastolic)
 
-	WebUI.click(findTestObject('Capture Vitals/Next Button'))
+		WebUI.click(findTestObject('Capture Vitals/Next Button'))
 	}
 	
 }
