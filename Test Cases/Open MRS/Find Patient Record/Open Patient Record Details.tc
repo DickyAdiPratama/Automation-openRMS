@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Open Patient Record Details</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0116d7d6-e1d7-4d2b-9088-ade89f191737</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>1ab12700-0ad2-4d3a-9c9e-f61187a6e149</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'dicky'</defaultValue>
+      <description></description>
+      <id>1ab12700-0ad2-4d3a-9c9e-f61187a6e149</id>
+      <masked>false</masked>
+      <name>name</name>
+   </variable>
+</TestCaseEntity>

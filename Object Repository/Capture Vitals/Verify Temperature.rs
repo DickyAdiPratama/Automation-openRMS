@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>Verify Temperature</name>
+   <tag></tag>
+   <elementGuidId>d78dce20-69e3-48e2-98af-d3a8363d6e91</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#w11</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//span[@id='w11']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>ee5fd7e9-0eb0-4848-8081-47583ba949d5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>error field-error</value>
+      <webElementGuid>171be5a2-f91a-44be-8af7-b3c577885cfd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>w11</value>
+      <webElementGuid>b7d95a57-ba1a-4b2d-99c3-f7cf3ab492df</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Maximum: 43</value>
+      <webElementGuid>ae5cbc96-90b2-461e-b00c-acf6324080b1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;w11&quot;)</value>
+      <webElementGuid>9db69d33-93e5-4a2e-8d99-671b08cb8a96</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//span[@id='w11']</value>
+      <webElementGuid>df08d602-a782-4066-bf7f-4e95ad3fd17e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//span[@id='temperature']/span[2]</value>
+      <webElementGuid>2bad7268-ba24-4cb7-ae59-9675522d4c7d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='°C'])[1]/following::span[1]</value>
+      <webElementGuid>e796a97f-197b-40f2-859c-030d9aefec69</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Temperature (c)'])[3]/following::span[3]</value>
+      <webElementGuid>08879a3a-9ea6-46df-8eed-87477e2b5075</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Pulse'])[2]/preceding::span[1]</value>
+      <webElementGuid>21dd7091-1619-489c-bbc4-374cd957521b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Pulse'])[3]/preceding::span[1]</value>
+      <webElementGuid>802cb049-6418-4f92-a150-62178d8ef735</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Maximum: 43']/parent::*</value>
+      <webElementGuid>cca1926f-34d2-401e-8e4d-9efb992093b1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//fieldset[4]/p/span/span[2]</value>
+      <webElementGuid>8baf90ff-eee0-4a53-83fb-924b339c9376</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[@id = 'w11' and (text() = 'Maximum: 43' or . = 'Maximum: 43')]</value>
+      <webElementGuid>f1670447-09d3-4a25-b7e7-9990778b3531</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

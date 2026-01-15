@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Search by ID</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4d883ea1-02c6-482a-8c3f-5b565387eb5c</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>da2ad4e4-64af-4eeb-900c-34cc396571a4</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'100HM1'</defaultValue>
+      <description></description>
+      <id>da2ad4e4-64af-4eeb-900c-34cc396571a4</id>
+      <masked>false</masked>
+      <name>ID</name>
+   </variable>
+</TestCaseEntity>

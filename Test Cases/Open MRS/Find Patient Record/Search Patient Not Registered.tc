@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Search Patient Not Registered</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7e1565ae-2a58-42a7-ab64-96990c2dbfdd</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>a9d1a96d-b8f8-4b87-8db0-0d4c30813a36</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'dicky prr'</defaultValue>
+      <description></description>
+      <id>a9d1a96d-b8f8-4b87-8db0-0d4c30813a36</id>
+      <masked>false</masked>
+      <name>name</name>
+   </variable>
+</TestCaseEntity>

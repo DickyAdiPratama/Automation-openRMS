@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Search by Name</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>774a35fa-8c36-41b7-a84b-608b49196dff</testCaseGuid>
+   <variable>
+      <defaultValue>'dicky'</defaultValue>
+      <description></description>
+      <id>6faeb3b0-923c-4aea-8226-808467a7c74d</id>
+      <masked>false</masked>
+      <name>name</name>
+   </variable>
+</TestCaseEntity>

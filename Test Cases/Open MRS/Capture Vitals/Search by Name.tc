@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Search by Name</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>51398d81-74b7-420e-b5e9-45dd75e8df79</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>8bb89d0c-9b57-4eb0-a06c-1a5ff045472e</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'dicky'</defaultValue>
+      <description></description>
+      <id>8bb89d0c-9b57-4eb0-a06c-1a5ff045472e</id>
+      <masked>false</masked>
+      <name>name</name>
+   </variable>
+</TestCaseEntity>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Search Patient Not Registered</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9bddb63a-6d68-45bd-87b5-aded87bdbfe2</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>7560186f-34d2-480b-be7e-331276fcb50b</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'bayu ahmad'</defaultValue>
+      <description></description>
+      <id>7560186f-34d2-480b-be7e-331276fcb50b</id>
+      <masked>false</masked>
+      <name>name</name>
+   </variable>
+</TestCaseEntity>

@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>Verify Respiratory rate</name>
+   <tag></tag>
+   <elementGuidId>5386f970-c650-4390-b3ed-fca6d591d139</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#w15</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//span[@id='w15']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>194613f3-3011-4a04-98e6-7d6eb7113dd4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>error field-error</value>
+      <webElementGuid>ec117e5b-d44b-4743-aeee-e752e88f4bac</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>w15</value>
+      <webElementGuid>97fccd1d-b92a-4fc1-94b3-119914b51bae</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Maximum: 99</value>
+      <webElementGuid>345f33aa-1413-4815-9ebd-6c8d6f63515e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;w15&quot;)</value>
+      <webElementGuid>933d1322-3150-4d2f-a667-5ee224da25e4</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//span[@id='w15']</value>
+      <webElementGuid>e5bc8907-529d-48bb-8e3c-e1fc7ff16c2c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//span[@id='respiratory_rate']/span[2]</value>
+      <webElementGuid>c006d0f0-1e17-49c2-81e6-8fe578759342</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='/min'])[2]/following::span[1]</value>
+      <webElementGuid>fab571dd-e331-462b-bb90-c63622ee7037</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Respiratory rate'])[3]/following::span[3]</value>
+      <webElementGuid>e8b065a9-a359-4c5d-99e6-503c21e44936</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Blood Pressure'])[2]/preceding::span[1]</value>
+      <webElementGuid>69175f5d-44a3-44da-825f-5353552602ea</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Blood Pressure'])[3]/preceding::span[1]</value>
+      <webElementGuid>270cb25b-3b9c-4b71-af0f-0c562e5d9aa3</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Maximum: 99']/parent::*</value>
+      <webElementGuid>d74ea5b2-9c5e-4f3a-98df-5310984250db</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//fieldset[6]/p/span/span[2]</value>
+      <webElementGuid>3c377ac5-a37d-4e73-8168-9892bf54c382</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[@id = 'w15' and (text() = 'Maximum: 99' or . = 'Maximum: 99')]</value>
+      <webElementGuid>7403be88-eeb9-444d-8bd3-1cab71cbbf05</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
